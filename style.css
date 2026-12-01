@@ -1,0 +1,42 @@
+:root{--bg:#0b1220;--surface:#131c30;--text:#e6edf7;--muted:#9aa8c0;--accent:#36bcf7;--accent2:#8a63ff;--border:#22304d}
+@media (prefers-color-scheme:light){:root{--bg:#f6f8fc;--surface:#fff;--text:#142036;--muted:#56657f;--accent:#0b7fc0;--accent2:#6a43e0;--border:#dbe3f0}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.logo{font-weight:800;font-size:1.4rem}.logo span{color:var(--accent)}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{color:var(--muted);font-size:.95rem;transition:color .2s}.links a:hover{color:var(--accent)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:60px 6vw;background:radial-gradient(circle at 80% 20%,color-mix(in srgb,var(--accent2) 25%,transparent),transparent 45%),radial-gradient(circle at 10% 80%,color-mix(in srgb,var(--accent) 20%,transparent),transparent 40%)}
+.eyebrow{color:var(--accent);font-weight:600}
+h1{font-size:clamp(3rem,10vw,6rem);line-height:1.05;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.typing{font-size:1.4rem;margin-top:10px;min-height:2em}#typed{color:var(--accent);font-weight:600}
+.cursor{animation:blink 1s infinite;color:var(--accent)}@keyframes blink{50%{opacity:0}}
+.sub{max-width:620px;color:var(--muted);margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:11px 22px;border-radius:999px;border:1px solid var(--border);font-weight:600;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--accent)}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border:0}
+.stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.stats div{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 22px;min-width:130px}
+.stats b{display:block;font-size:1.7rem;color:var(--accent)}.stats span{color:var(--muted);font-size:.85rem}
+section{padding:70px 6vw;max-width:1100px;margin:auto}
+h2{font-size:2rem;margin-bottom:26px}h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 12px 30px rgba(54,188,247,.15)}
+.card.wide{grid-column:1/-1}
+h3{font-size:1.1rem}h4{color:var(--accent);font-weight:600;font-size:.92rem;margin:2px 0 8px}
+.card p{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{font-size:.78rem;padding:4px 11px;border-radius:999px;border:1px solid var(--border);color:var(--muted)}
+.timeline{border-left:2px solid var(--border);padding-left:24px}
+.item{position:relative;margin-bottom:28px}
+.item::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.item time{color:var(--accent2);font-size:.85rem;font-weight:600}
+.item ul,.list{margin:8px 0 0 18px;color:var(--muted)}.item li,.list li{margin-bottom:6px}
+.contact{text-align:center}.contact h2::after{margin-inline:auto}.contact p{color:var(--muted)}.contact .cta{justify-content:center}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--border);font-size:.9rem}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
+@media (max-width:640px){.links{gap:12px}.nav{flex-direction:column;gap:6px}}
